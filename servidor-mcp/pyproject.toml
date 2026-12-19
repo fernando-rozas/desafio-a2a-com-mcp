@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "servidor-mcp"
+version = "1.0.0"
+description = "Servidor MCP em Streamable HTTP para reserva de salas (Hill Valley Tech)"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp==2.4.0",
+    "pydantic==2.14.4",
+    "uvicorn==0.58.0",
+]
+
+[project.scripts]
+servidor-mcp = "servidor:main"
+
+[tool.setuptools]
+py-modules = ["servidor"]

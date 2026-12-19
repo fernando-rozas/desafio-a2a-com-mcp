@@ -1,6 +1,8 @@
 .env
 .venv/
 __pycache__/
+build/
+*.egg-info/
 node_modules/
 dist/
 *.log
